@@ -28,6 +28,8 @@ jobs:
 
       - name: Install dependencies
         run: npm install
+    - name: Prepare web assets
+      run: npm run copy-web
 
       - name: Install matching Android platform
         run: |
