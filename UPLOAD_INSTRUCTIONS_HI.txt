@@ -1,0 +1,16 @@
+CONNECT MY NEED - FINAL ANDROID BUILD SOURCE
+
+IMPORTANT:
+1. Is ZIP ko phone ke File Manager me Extract karein.
+2. Extract hone par jo files/folder dikhte hain, un sab ko GitHub repository connect-my-need ke ROOT me upload karein.
+   ROOT ka matlab README.txt aur index.html wali wahi main jagah.
+3. .github folder ko bhi zaroor upload karein. Iske andar workflows/android.yml hona chahiye.
+4. Existing files ko replace karne ka prompt aaye to same-name files replace karein; extra purani unrelated files delete na karein.
+5. GitHub par Commit changes karein.
+6. Repository me Actions tab kholen. Build CONNECT MY NEED Android APK workflow ko select karke Run workflow karein.
+7. Build complete hone par workflow run ke Artifacts section se connect-my-need-debug-apk download karein.
+
+NOTE:
+- Ye Android DEBUG APK build workflow hai, Play Store release-signed AAB/APK nahi.
+- Ye app ke current website frontend ko Android wrapper me package karta hai.
+- Live payment gateway, seller inventory, delivery partners, real pharmacy/doctor integrations is ZIP se automatically enable nahi hote.

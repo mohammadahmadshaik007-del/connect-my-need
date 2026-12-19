@@ -1,0 +1,16 @@
+{
+  "name": "connect-my-need",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CONNECT MY NEED Android app build",
+  "scripts": {
+    "copy-web": "mkdir -p www && cp index.html www/ && cp manifest.webmanifest www/ && cp sw.js www/ && cp icon-192.png www/ && cp icon-512.png www/"
+  },
+  "dependencies": {
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "@capacitor/android": "^7.4.3"
+  }
+}
