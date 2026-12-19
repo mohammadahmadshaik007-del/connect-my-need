@@ -1,6 +1,6 @@
 {
   "appId": "com.connectmyneed.app",
-  "appName": "CONNECT MY NEED",
-  "webDir": "www",
+  "appName": "CONNECT MY NEED"
+  "webDir": "." 
   "bundledWebRuntime": false
 }
